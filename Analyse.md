@@ -1,0 +1,7 @@
+## Analyseren
+
+Tijdens het analyseren zijn wij samen ideeën gaan bedenken waar wij de squad pagina op kunnen sorteren. Dit hebben we gaan op een fel a3 papier. 
+
+We zijn tot verschillende ideeën gekomen, hier het resultaat:
+
+<img width='50%' src='https://user-images.githubusercontent.com/62908209/218440805-a9c7ff79-1089-4051-9049-88c46fd85eee.jpeg'>
