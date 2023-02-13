@@ -1,6 +1,6 @@
 ## Analyseren
 
-Tijdens het analyseren zijn wij samen ideeën gaan bedenken waar wij de squad pagina op kunnen sorteren. Dit hebben we gaan op een fel a3 papier. 
+Tijdens het analyseren zijn wij samen ideeën gaan bedenken waar wij de squad pagina op kunnen sorteren. Dit hebben we gaan op een groot fel papier. 
 
 We zijn tot verschillende ideeën gekomen, hier het resultaat:
 
