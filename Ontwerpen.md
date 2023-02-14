@@ -8,4 +8,4 @@ Bij het ontwerpen heb ik van een idee 6 verschillende ontwerpen gemaakt, dit heb
 
 ### Keuze
 
-Ik heb besloten dat ik het 4e kaartje wil uitwerken, dit is het 4e plaatje van de eerste afbeelding.
+Ik heb besloten dat ik het 3e kaartje wil uitwerken, dit is het 3e plaatje van de eerste afbeelding.
