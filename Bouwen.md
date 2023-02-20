@@ -7,4 +7,26 @@ Om de data te gebruiken heb ik het volgende gedaan:
 ```js
 const url = "https://whois.fdnd.nl/api/v1/squad/squad-a-2022";
 ```
-Hier definieer ik naar de api en squad a, hiermee kan ik de data uit 
+Hier definieer ik naar de api en squad a, hiermee kan ik de data uit de api halen. 
+
+```html 
+    <div class="overview">
+      <div class="cards">
+        <% squad.members.forEach(member => { %>
+        <a id="website" href="<%= member.website %>">
+          <div class="card">
+            <img
+              class="card-img"
+              src="<%= member.avatar %>"
+              alt="Profiel foto van <%= member.name %>"
+              onerror="this.onerror=null;this.src='/assets/fdnd.jpeg';"
+            />
+            <h2><%= member.name %> <%= member.prefix %> <%= member.surname %></h2>
+            <h4><%= member.gitHubHandle %></h4>
+            <p><%= member.id %></p>
+          </div>
+        </a>
+        <% }) %>
+      </div>
+    </div>
+```
