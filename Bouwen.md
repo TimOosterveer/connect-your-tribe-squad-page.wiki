@@ -30,3 +30,5 @@ Hier definieer ik naar de api en squad a, hiermee kan ik de data uit de api hale
       </div>
     </div>
 ```
+
+Met het loopen van de data heb ik een kaartje gemaakt wat vervolgens voor elke member gebruikt wordt, heel gaaf dat ik dit geleerd heb in de afgelopen weken.
