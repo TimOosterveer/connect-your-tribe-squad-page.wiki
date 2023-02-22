@@ -1,5 +1,7 @@
 ## Analyseren
 
+
+
 Tijdens het analyseren zijn wij samen in een groepje van vier ideeën gaan bedenken waar wij de squad pagina op kunnen sorteren. Dit hebben we gaan op een groot fel papier. 
 
 We zijn tot verschillende ideeën gekomen, hier het resultaat:
