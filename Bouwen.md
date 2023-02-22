@@ -2,7 +2,7 @@ Tijdens het bouwen heb ik verschillende toegepast die ik heb geleerd tijdens de 
 
 Hier een aantal voorbeelden:
 
-Om de data te gebruiken heb ik het volgende gedaan:
+Om de data te op te halen heb ik het volgende gedaan:
 
 ```js
 const url = "https://whois.fdnd.nl/api/v1/squad/squad-a-2022";
