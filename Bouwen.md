@@ -1,4 +1,4 @@
-Tijdens het bouwen heb ik verschillende toegepast die ik heb geleerd tijdens de college's. Het ging vooral over het gebruiken van data van de api en het maken van een loop.
+Tijdens het bouwen heb ik verschillende dingen toegepast die ik heb geleerd tijdens de college's. Het ging vooral over het gebruik van data van de api en het maken van een loop. 
 
 Hier een aantal voorbeelden:
 
@@ -7,6 +7,15 @@ Om de data te op te halen heb ik het volgende gedaan:
 ```js
 const url = "https://whois.fdnd.nl/api/v1/squad/squad-a-2022";
 ```
+
+```js
+async function fetchJson(url) {
+  return await fetch(url)
+    .then((response) => response.json())
+    .catch((error) => error);
+}
+```
+
 Hier definieer ik naar de api en squad a, hiermee kan ik de data uit de api halen. 
 
 ```html 
